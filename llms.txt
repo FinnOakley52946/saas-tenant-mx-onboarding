@@ -1,0 +1,19 @@
+# saas-tenant-mx-onboarding
+
+> A typed Python service that configures tenant MX priorities and gates account activation on mail readiness.
+
+## What this repository proves
+
+User outcome: Moves tenant MX setup and activation checks into one runnable service.
+Use case: tenant mail onboarding
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url: str = "https://api.infrai.cc/v1"`
+
+Infrai capabilities used: dns.domain.get, dns.domain.add, dns.record.upsert, dns.record.list, email.domain.list
+Runnable entry points: see README.md
+Verification sources: `tests/test_tenant_mail_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
